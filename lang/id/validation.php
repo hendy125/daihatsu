@@ -1,0 +1,30 @@
+<?php
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'unique' => ':attribute sudah dipakai.',
+    'string' => ':attribute harus berupa teks.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'regex' => 'Format :attribute tidak valid.',
+    'exists' => ':attribute yang dipilih tidak tersedia.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'integer' => ':attribute harus berupa angka.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'date_format' => ':attribute harus berformat jam:menit.',
+    'after_or_equal' => ':attribute tidak boleh sebelum :date.',
+    'image' => ':attribute harus berupa gambar.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'uploaded' => ':attribute gagal diunggah. Periksa ukuran berkas.',
+    'dimensions' => 'Dimensi :attribute terlalu besar (maksimal 6000 piksel).',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'current_password' => 'Kata sandi sekarang salah.',
+    'array' => ':attribute tidak valid.',
+    'max' => ['string' => ':attribute maksimal :max karakter.', 'file' => ':attribute maksimal :max KB.', 'numeric' => ':attribute maksimal :max.', 'array' => ':attribute maksimal :max berkas.'],
+    'min' => ['string' => ':attribute minimal :min karakter.', 'numeric' => ':attribute minimal :min.'],
+    'password' => ['letters' => ':attribute harus mengandung huruf.'],
+    'attributes' => [
+        'name' => 'Nama', 'phone' => 'Nomor WhatsApp', 'car' => 'Pilihan unit', 'test_drive_date' => 'Tanggal test drive',
+        'test_drive_time' => 'Jam test drive', 'password' => 'Kata sandi', 'title' => 'Judul', 'summary' => 'Ringkasan',
+        'photo' => 'Foto', 'email' => 'Email', 'photos.*' => 'Foto', 'caption' => 'Keterangan', 'variants.*.name' => 'Nama tipe', 'variants.*.price' => 'Harga', 'ends_at' => 'Tanggal berakhir',
+    ],
+];

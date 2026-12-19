@@ -1,0 +1,4 @@
+# Hanya gambar yang boleh disajikan dari folder unggahan
+<FilesMatch "\.(?i:php|phtml|phar)$">
+    Require all denied
+</FilesMatch>
